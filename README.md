@@ -38,6 +38,3 @@ Upcoming enhancements such as parameters, additional cohorts, new KPIs, row‑le
 
 ## Credits
 Licenses for data, attributions for icons/maps/palettes, and maintainer contact details or issue link for feedback and contributions.
-[7](https://docs.gitlab.com/user/markdown/)
-[8](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
-[9](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
